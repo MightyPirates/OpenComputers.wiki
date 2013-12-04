@@ -18,3 +18,9 @@ This "API" serves a global table that allows you to refer to colors by their nam
 - Black (`black`), Number: 15
 
 Note that the indexing starts at zero, not one.
+
+Useful for setting or getting bundled redstone output or input, for example:
+```lua
+local rs = component.redstone
+rs.setBundledOutput(sides.back, colors.green, rs.getBundledInput(sides.front, colors.blue))
+```
