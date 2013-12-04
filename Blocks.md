@@ -6,6 +6,8 @@ Used to control non-component blocks, such as vanilla blocks or blocks from othe
 
 Cable
 -----------
+A cheap way of connecting blocks.
+
 Capacitor
 ----------
 Stores energy for later use. Can be filled and emptied very quickly.
