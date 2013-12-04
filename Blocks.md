@@ -46,7 +46,7 @@ Converts power from other mods to the internal energy type. Default Conversion r
 
 BuildCraft MJ: 1:5.
 
-IndustrialCraft² EU: :.
+IndustrialCraft² EU: 1:2.
 
 Universal Electricity Joules: 1:5.
 
@@ -56,7 +56,7 @@ Distributes energy inside the network. You will need one of these per network. A
 
 Robot
 -----------------
-Unlike computers, robots can move around and interact with the world much like a player can. They can *not*  interact with external components, however!
+Unlike computers, robots can move around and interact with the world much like a player can. They can **not**  interact with external components, however!
 
 Router
 -----------------
