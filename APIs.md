@@ -13,7 +13,7 @@ The standard libraries aside, OpenComputers comes with a couple of additional, b
 - [[Colors|API/Colors]]: a global table that allows referencing standard Minecraft colors by name.
 - [[Component|API/Component]]: look-up and management of components attached to the computer.
 - [[Event|API/Event]]: a very rudimentary event system (intended for libraries) and filtered signal pulling.
-- [[FileSystem|API/FileSystem]: abstracted interaction with file system components.
+- [[FileSystem|API/FileSystem]]: abstracted interaction with file system components.
 - [[HTTP|API/HTTP]]: a simple wrapper for HTTP requests.
 - [[Keyboard|API/Keyboard]]: a table of key codes by name and pressed key tracking.
 - [[Robot|API/Robot]]: abstracted access to robot actions.
