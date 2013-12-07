@@ -1,7 +1,6 @@
 This component represents a vanilla command block.
 
-Component name: `command_block`.
-
+Component name: `command_block`.  
 Callbacks:
 - `getValue(): string`  
   The currently set command.
