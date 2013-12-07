@@ -7,8 +7,6 @@ This page lists all items OpenComputers adds to the game. For crafting recipies 
 
 Used to display information about blocks, such as their address and component name.
 Also displays the error that caused a computer to crash if it did not shut down normally.
-## Floppy Disk
-![Floppy Disk](http://i.imgur.com/apssABe.png)
 
 
 # Components
@@ -16,6 +14,9 @@ Also displays the error that caused a computer to crash if it did not shut down 
 ![ Crafting Upgrade ](http://i.imgur.com/4wjjaod.png)
 
 Enables robots to use the top left area of their inventory for crafting objects. Items have to be aligned as they would be in a crafting table.
+
+## Floppy Disk
+![Floppy Disk](http://i.imgur.com/apssABe.png)
 
 ## Generator Upgrade
 ![Generator Upgrade](http://i.imgur.com/5Z1SIA2.png)
