@@ -1,6 +1,6 @@
 This component represents a vanilla note block.
 
-Component name: `note_block`.
+Component name: `note_block`.  
 Callbacks:
 - `getPitch(): number`  
   Gets the current pitch set on the note block. This will always be a number in the interval [1, 25].
