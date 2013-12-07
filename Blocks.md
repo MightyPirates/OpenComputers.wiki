@@ -62,7 +62,7 @@ Can be attached to screens to allow typing on them.
 
 Power Converter
 -----------------
-![Power Converter](http://i.imgur.com/XHtL6MFs.jpg)
+![Power Converter](http://i.imgur.com/XHtL6MF.jpg)
 
 Converts power from other mods to the internal energy type. Default Conversion rates:
 
