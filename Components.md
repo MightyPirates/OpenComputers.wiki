@@ -9,7 +9,6 @@ These components come with the mod and allow interacting with blocks or items of
 - [[Generator Upgrade|Component/Generator]]
 - [[Graphics Card|Component/GPU]]
 - [[Network Card / Wireless Network Card|Component/Modem]]
-- [[Power Distributor|Component/Power]]
 - [[Redstone Card|Component/Redstone]]
 - [[Robot|Component/Robot]]
 
