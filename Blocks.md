@@ -131,7 +131,7 @@ Display text, controlled by a [[Graphics Card|Items#advanced-graphics-card]] in 
 
 See the basic screen for more general information on screens.
 
-This screen allows mouse input: it generates a `click` signal on all computers in its network whenever a user either right-clicks/activates a screen *without* a keyboard on the display area - like a giant touch screen - or when left clicking on the display area in the GUI of a screen *with* a keyboard.
+This screen allows mouse input: it generates a `click` signal on all computers in its network whenever a user either right-clicks/activates the display area of a screen *without* a keyboard - like a giant touch screen - or when left clicking on the display area in the GUI of a screen *with* a keyboard.
 
 Superior Screen
 ---------------
