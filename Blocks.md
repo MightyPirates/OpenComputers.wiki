@@ -24,7 +24,7 @@ Capacitor
 
 Stores energy for later use. Can be filled and emptied very quickly. Note that some blocks have a small, internal storage capacity, to allow getting started quickly with a small setup (currently: [[computer cases|Blocks#basic-case]] and [[Power Converters|Blocks#power-converter]]). This means you will have to keep supplying power almost non-stop, to avoid computers shutting down due to power loss. To increase the time a network can continue to function without new power being injected into it you can build capacitors to increase the networks' energy storage capacity.
 
-You'll also want to have some capacitors ready to allow charging robots at a reasonable pace without bringing down all other components in your network, once you get some. Otherwise they'll just suck your network dry.
+You'll also want to have some capacitors ready to allow charging robots at a reasonable pace without bringing down all other components in your network. Otherwise they'll just suck your network dry.
 
 Basic Case
 ----------
