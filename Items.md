@@ -89,8 +89,8 @@ Allows reading and emitting redstone signals around the computer or robot.
 RedNet is supported.
 
 RedLogic is supported.
-## WLan Card
-![WLan Card](http://i.imgur.com/UAEnyKC.png)
+## Wireless Network Card
+![Wireless Network Card](http://i.imgur.com/UAEnyKC.png)
 
 Allows wireless sending of network messages in addition to normal ones. Make sure to set the signal strength or no wireless packet will be sent!
 
