@@ -1,4 +1,4 @@
-This page lists all blocks OpenComputers adds to the game.
+This page lists all blocks OpenComputers adds to the game. Please check the recipes via NEI, since they're still subject to change, and there may even be context-specific recipes at some point in the future (i.e. recipes using BuildCraft, IndustrialCraft² or GregTech specific parts, based on which of these mods are installed).
 
 Adapter
 -------
