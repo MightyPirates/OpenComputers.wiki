@@ -64,4 +64,4 @@ In the most cases you'll already have these dependencies installed.
 
 [Lua]: http://www.lua.org/
 [Eris]: https://github.com/fnuecke/eris
-[config]: https://github.com/MightyPirates/OpenComputers/reference.conf
+[config]: https://github.com/MightyPirates/OpenComputers/blob/master/reference.conf
