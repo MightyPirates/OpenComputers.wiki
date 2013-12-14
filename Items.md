@@ -90,13 +90,13 @@ Floppy Disk
 
 Small and cheap storage device that can be inserted into [[disk drives|Blocks#disk-drive]], tier three [[computer cases|Blocks#superior-case]] and [[robots|Blocks#robot]].
 
-Hard Disk Drive (HDD)
+Hard Disk Drive
 ---------------------
 ![HDD Tier 1](http://i.imgur.com/DsKZSJv.png)
 ![HDD Tier 2](http://i.imgur.com/fy2yp0O.png)
 ![HDD Tier 3](http://i.imgur.com/uda8KKF.png)
 
-Hard drives come in three tiers, with increasing storage capacity (each tier's capacity is configurable). They can store more data than a simple floppy, but are also more expensive to craft. They can also only be installed in [[computer cases|Blocks#basic-case]]. They can *not* be installed in robots.
+Hard disk drives (HDDs) come in three tiers, with increasing storage capacity (each tier's capacity is configurable). They can store more data than a simple floppy, but are also more expensive to craft. They can also only be installed in [[computer cases|Blocks#basic-case]]. They can *not* be installed in robots.
 
 Miscellaneous
 ============
