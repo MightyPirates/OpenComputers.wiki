@@ -91,7 +91,7 @@ Floppy Disk
 Small and cheap storage device that can be inserted into [[disk drives|Blocks#disk-drive]], tier three [[computer cases|Blocks#superior-case]] and [[robots|Blocks#robot]].
 
 Hard Disk Drive
----------------------
+---------------
 ![HDD Tier 1](http://i.imgur.com/DsKZSJv.png)
 ![HDD Tier 2](http://i.imgur.com/fy2yp0O.png)
 ![HDD Tier 3](http://i.imgur.com/uda8KKF.png)
