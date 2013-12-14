@@ -14,3 +14,5 @@ Now open the inventory of the Basic Case you just placed and insert the graphics
 
 After you've done that, press the power button (the big button in the middle of the GUI). And that's it, you *should* have a running computer!
 ![Terminal](http://i.imgur.com/qWXliN8.png)
+
+**Next up: [[writing programs|Tutorial/WritingCode]].**
