@@ -1,0 +1,14 @@
+This tutorial will demonstrate how to build a simple computer.
+
+The first step is getting all the materials: you'll need a [[Basic Case|Blocks#basic-case]], a [[Basic Screen|Blocks#basic-screen]], a [[Keyboard|Blocks#keyboard]], a [[Basic Graphics Card|Blocks#basic-graphics-card]], some [[RAM|Items#memory]], a [[Power Converter|Blocks#power-converter]] and lastly, some power source. We'll use a BuildCraft Stirling Engine in this example.
+![Items](http://i.imgur.com/CErHpCu.png)
+
+Now place them like in this image:
+![Placement](http://i.imgur.com/fcWUzZY.png)
+Note that you can actually place them in any constellation you wish, as long as the blocks are next to each other. Make sure your energy source actually produces energy and feeds it into the converter (e.g. when using Thermal Expansion energy cells make sure the right faces *emit* power).
+
+Now open the inventory of the Basic Case you just placed and insert the graphics card and the RAM into it:
+![Inventory](http://i.imgur.com/8fwanGy.png)
+
+After you've done that, press the power button (the big button in the middle of the GUI). And that's it, you *should* have a running computer!
+![Terminal](http://i.imgur.com/qWXliN8.png)
