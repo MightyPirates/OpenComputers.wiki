@@ -8,7 +8,7 @@ This API provides some more general operations on strings and data serialization
   Pads a string with whitespace on the left up to the specified length.
 - `text.trim(value: string): string`  
   Removes whitespace characters from the start and end of a string.
-- `text.serialize(value: any): string`  
+- `text.serialize(value: any except functions): string`  
   Generates a string from an object that can be parsed again using `text.unserialize`. The generated output is essentially Lua code. Supports basic types (nil, boolean, number, string) and tables without cycles (will error out when cycles are detected). Properly handles NaN values and infinity.  
   This function can be useful for sending messages via a network card.
 - `text.unserialize(value: string): any`  
