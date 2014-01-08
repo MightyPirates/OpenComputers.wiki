@@ -1,4 +1,4 @@
-This component represents a [[Redstone card|Items]]. Note that the functions for bundled input/output are only available if a mod providing bundled Redstone (RedLogic, MineFactory Reloaded) is installed.
+This component represents a [[Redstone card|Items]]. Note that the functions for bundled input/output are only available if a mod providing bundled Redstone (RedLogic, Project Red (with Version  1.1), MineFactory Reloaded) is installed.
 
 Component name: `redstone`.  
 Callbacks:
