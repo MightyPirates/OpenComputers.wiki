@@ -21,7 +21,7 @@ Currently the library is distributed with the mod for Windows, Mac OS X (Intel O
 Modularity
 ----------
 
-You can add and remove components such as expansion cards and hard drives. This means it takes a little more effort to get your first computer, but adds a whole new level of flexibility. For example, you could build a pure "server" by having a computer that only has a network card, but no graphics card, Or a "mainframe" that contains large amounts of graphics processing, networking, I/O and RAM. Etc.
+You can add and remove components such as expansion cards and hard drives. This means it takes a little more effort to get your first computer, but adds a whole new level of flexibility. For example, you could build a pure "server" by having a computer that only has a network card, but no graphics card, Or a "workstation" that contains large amounts of graphics processing, networking, I/O and RAM. Etc.
 
 Resource Limits
 ---------------
