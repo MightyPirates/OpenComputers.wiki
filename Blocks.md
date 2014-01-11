@@ -103,9 +103,10 @@ Redstone I/O
 
 Allows reading and emitting redstone signals around the block. Can be controlled by any computer the block is connected to. This is basically like an external [[redstone card|Items#redstone-card]].
 - This also supports RedLogic wires, if present, including colored and bundled wires.
-- This also supports MineFactory Reloaded cables, if present.
+- This also supports MineFactory Reloaded RedNet cables.
+- This also supports Project: Red wires, including colored and bundled wires.
 
-Like redstone cards, this offers the [[redstone component|Component/Redstone]] API.
+Like redstone cards, this offers the [[redstone component|Component/Redstone]] API. Note that while redstone cards rely on the container's orientation for the sides in their API, the redstone I/O block always uses absolute directions.
 
 Robot
 -----
