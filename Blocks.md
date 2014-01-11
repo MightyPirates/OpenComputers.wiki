@@ -85,7 +85,7 @@ Power Converter
 Converts power from other mods to the internal energy type.  
 The default conversion rates are:
 - BuildCraft MJ: 1:1.
-- IndustrialCraft² EU: 4:1.
+- IndustrialCraft² EU: 2.5:1.
 - Thermal Expansion RF: 10:1
 - Universal Electricity Joules: 1:1.
 
