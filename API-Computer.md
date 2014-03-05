@@ -15,7 +15,7 @@ This API mainly provides information about the computer a Lua state is running o
 - `computer.maxEnergy(): number`  
   The maximum amount of energy that can be stored in the network the computer is in. For a robot this is the size of the robot's internal buffer (what you see in the robot's GUI).
 - `computer.isRobot(): boolean`  
-  Whether this computer is a robot or not. Mostly useful to allow failing early in some programs, such as the built-in `dig` program.
+  ~~Whether this computer is a robot or not. Mostly useful to allow failing early in some programs, such as the built-in `dig` program.~~ This method is deprecated, it will be removed soon. Use `component.isAvailable("robot")` instead.
 - `computer.uptime(): number`  
   The time in real world seconds this computer has been running, measured based on the world time that passed since it was started - meaning this will not increase while the game is paused, for example.
 - `computer.shutdown([reboot: boolean])`  
