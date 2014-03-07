@@ -5,7 +5,7 @@ Note that all there is an alias for the `filesystem` table, `fs`. So whenever yo
 - `filesystem.isAutorunEnabled(): boolean`  
   Returns whether autorun is currently enabled. If this is `true`, newly mounted file systems will be checked for a file named `autorun[.lua]` in their root directory. If such a file exists, it is executed.
 - `filesystem.setAutorunEnabled(value: boolean)`  
-  Sets whether autorun should be enabled.
+  Sets whether autorun files should be ran on startup.
 - `filesystem.canonical(path: string): string`  
   Returns the canonical form of the specified path, i.e. a path containing no "indirections" such as `.` or `..`. For example, the paths `/tmp/../bin/ls.lua` and `/bin/./ls.lua` are equivalent, and their canonical form is `/bin/ls.lua`.  
   Note that this function truncates relative paths to their topmost "known" directory. For example, `../bin/ls.lua` becomes `bin/ls.lua`. It stays a relative path, however - mind the lack of a leading slash.
