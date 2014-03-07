@@ -27,7 +27,7 @@ This API mainly provides information about the computer a Lua state is running o
   Registers a new user with this computer. Returns `true` if the user was successfully added. Returns `nil` and an error message otherwise.  
   The user must be currently in the game. The user will gain full access rights on the computer.
 - `computer.removeUser(name: string): boolean`  
-  Unregisters a user from this computer. Returns `true` if the user was removed, `false` if he wasn't registered in the first place.  
+  Unregisters a user from this computer. Returns `true` if the user was removed, `false` if they weren't registered in the first place.  
   The user will lose all access to this computer. When the last user is removed from the user list, the computer becomes accessible to all players.
 - `computer.pushSignal(name: string[, ...])`  
   Pushes a new signal into the queue. Signals are processed in a FIFO order. The signal has to at least have a name. Arguments to pass along with it are optional. Note that the types supported as signal parameters are limited to the basic types nil, boolean, number and string, tables and functions are not supported.
