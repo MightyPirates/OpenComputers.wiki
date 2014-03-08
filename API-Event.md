@@ -23,3 +23,15 @@ This API provides a rudimentary event system. It is primarily intended to be use
   Per default, this returns `true` if the combination Ctrl+Alt+C is pressed.
 - `event.onError(message: any)`  
   Global event callback error handler. If an event listener throws an error, we handle it in this function to avoid it bubbling into unrelated code (that only triggered the execution by calling `event.pull`). Per default, this logs errors into a file on the temporary file system.
+
+
+This example will check if the computer has been running for over 300 seconds every 30 seconds, and if it has, it reboots it:
+```lua
+local computer = require("computer")
+local event = require("event")
+
+function onTimer()
+    computer.shutdown(true)
+end
+event.timer(30, onTimer, 50) --run 50 times, then stop. If it's still not past 300 seconds by then, we've got other things to worry about.
+```
