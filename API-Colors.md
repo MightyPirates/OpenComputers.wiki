@@ -21,6 +21,8 @@ Note that the indexing starts at zero, not one.
 
 Useful for setting or getting bundled redstone output or input, for example:
 ```lua
+local component = require("component")
+local colors = require("colors")
 local rs = component.redstone
 rs.setBundledOutput(sides.back, colors.green, rs.getBundledInput(sides.front, colors.blue))
 ```
