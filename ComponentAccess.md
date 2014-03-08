@@ -8,6 +8,7 @@ To get a list of all components attached to your computer you can do this:
 ```
 # lua
 Lua 5.2.3 Copyright (C) 1994-2013 Lua.org, PUC-Rio
+lua> local component = require("component")
 lua> for k,v in component.list() do print(k, v) end
 xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx    keyboard
 xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx    screen
@@ -33,11 +34,13 @@ Proxies
 -------
 So now that we know how to get the address of components, let's see how we can interact with them. There are two ways to go about this. One is to call `component.invoke(address, method, ...)`. For example:
 ```lua
+local component = require("component")
 component.invoke(modemAddress, "broadcast", port, data)
 ```
 
 The usually preferred way will usually be to get a proxy, however. A proxy is simply a table that provides one function for each API callback, named after that callback. In addition, each proxy has two fields: `address`, which holds the address of the wrapped component, and `type`, which holds the type of the component. You can get a proxy like this:
 ```lua
+local component = require("component")
 local proxy = component.proxy(address)
 
 -- The call above using the proxy:
