@@ -11,6 +11,8 @@ Callbacks:
 
 Example use:
 ```lua
+local component = require("component")
+
 local cb = component.command_block -- get primary command block
 -- os.time() returns "in-game seconds" with a 6000 tick offset, so that
 -- midnight is actually midnight.
