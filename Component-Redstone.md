@@ -15,10 +15,13 @@ Callbacks:
 - `getBundledOutput(side: number, color: number): number`  
   Like `getOutput`, but for bundled output, getting the value for the channel with the specified [[color|API/Colors]].
 - `setBundledOutput(side: number, color: number, value: number): number`  
-  Like `setOutput`, but for bundled output, setting the value for the channel with the specified [[color|API/Colors]].
+  Like `setOutput`, but for bundled output, setting the value for the channel with the specified 
+  Note that for mods such as ProjectRed, low values(such as 15) may not function correctly for simple on/off values(opening a door for example). You may need to use a higher value, such as 255.
+[[color|API/Colors]].
 
 Example use:
 ```lua
+local component = require("component")
 local rs = component.redstone -- get primary redstone component
 print(rs.getInput(sides.back))
 rs.setBundledOutput(sides.bottom, colors.green, rs.getBundledInput(sides.top, colors.red))
