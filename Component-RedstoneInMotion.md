@@ -16,6 +16,10 @@ Callbacks:
 
 Example use:
 ```lua
+local component = require("component")
+local event = require("event")
+local sides = require("sides")
+
 local cc = component.carriage -- get primary carriage controller
 cc.move("up")
 local _, _, result, reason, x, y, z = event.pull("carriage_moved")
