@@ -16,6 +16,8 @@ The following aliases are defined per default:
 
 Useful for setting or getting redstone outputs or inputs, for example:
 ```lua
+local component = require("component")
+local sides = require("sides")
 local rs = component.redstone
 rs.setOutput(sides.back, rs.getInput(sides.left))
 ```
