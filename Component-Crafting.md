@@ -7,6 +7,7 @@ Callbacks:
 
 Example use:
 ```lua
+local component = require("component")
 local c = component.crafting -- get primary crafting component
 c.craft(10) -- craft up to 10 items
 ```
