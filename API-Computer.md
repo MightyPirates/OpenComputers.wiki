@@ -35,3 +35,12 @@ This API mainly provides information about the computer a Lua state is running o
   Tries to pull a signal from the queue, waiting up to the specified amount of time before failing and returning `nil`. If no timeout is specified waits forever.  
   The first returned result is the signal name, following results correspond to what was pushed in `pushSignal`, for example. These vary based on the even type.  
   **Important**: it is generally advisable to use `event.pull` to wait for events, as opposed to calling this directly. Using `event.pull` will ensure that any other signals arriving in the meantime will be distributed as events, which is required by some libraries to work correctly (e.g. the [[term|API/Term]] API). It also provides more advanced filtering.
+
+
+This example will reboot the computer if it has been running for at least 300 seconds(5 minutes)
+```lua
+local computer = require("computer")
+if computer.uptime() >= 300 then
+    computer.shutdown(true)
+end
+```
