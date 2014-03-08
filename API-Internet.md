@@ -58,3 +58,5 @@ else
 	print("Connection failed.")
 end
 ```
+
+For a more advanced example, check out the IRC Client program available in the latest release of OpenComputers: [irc.lua](https://github.com/MightyPirates/OpenComputers/blob/master/src/main/resources/assets/opencomputers/lua/component/internet/bin/irc.lua)
