@@ -23,6 +23,8 @@ Callbacks:
 Example use:
 ```lua
 local component = require("component")
+local sides = require("sides")
+local colors = require("colors")
 local rs = component.redstone -- get primary redstone component
 print(rs.getInput(sides.back))
 rs.setBundledOutput(sides.bottom, colors.green, rs.getBundledInput(sides.top, colors.red))
