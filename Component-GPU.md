@@ -41,6 +41,7 @@ Callbacks:
 
 Example use:
 ```lua
+local component = require("component")
 local gpu = component.gpu -- get primary gpu component
 local w, h = gpu.getResolution()
 gpu.fill(1, 1, w, h, " ") -- clears the screen
