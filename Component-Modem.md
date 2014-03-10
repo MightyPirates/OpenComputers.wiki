@@ -10,7 +10,7 @@ Callbacks:
   Returns whether the specified "port" is currently being listened on. Messages only trigger signals when they arrive on a port that is open.
 - `open(port: number): boolean`  
   Opens the specified port number for listening. Returns `true` if the port was opened, `false` if it was already open.
-- `close([port: number]): boolean`
+- `close([port: number]): boolean`  
   Closes the specified port (default: all ports). Returns true if ports were closed.
 - `send(address: string, port: number[, ...]): boolean`  
   Sends a network message to the specified address. Returns `true` if the message was sent. This does *not* mean the message was received, only that it was sent. No port-sniffing for you.  
