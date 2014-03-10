@@ -23,8 +23,9 @@ This library wraps functionality of Internet cards.
 Note for internet.open, you may also do this:
 ```lua
 local handle = internet.open(...)
-handle:read(10)
+data = handle:read(10)
 handle:write("1234")
+handle:close()
 ```
 
 
