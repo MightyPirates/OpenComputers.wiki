@@ -29,9 +29,9 @@ end
 
 Good:
 ```lua
-function f(arg1, ...)
-  checkArg(1, arg1, "string")
-  if arg1 then
+function f(name, ...)
+  checkArg(1, name, "string")
+  if name then
     local result = 1
     -- We extrapolate the b-spline of the non-euclidean space to
     -- determine the fraction of potential failures encountered.
