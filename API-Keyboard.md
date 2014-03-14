@@ -1,6 +1,6 @@
 This API allows you to refer to key codes by name, using the `keyboard.keys` table. This is a two-directional table, for example, the value of `keyboard.keys.numpad0` is `0x52`, and the value of `keyboard.keys[0x52]` is the string `numpad0`.
 
-Please see [the Lua file containing the API's implementation](keyboard) for the list of available names.
+Please see [the Lua file containing the API's implementation](https://github.com/MightyPirates/OpenComputers/blob/master/src/main/resources/assets/opencomputers/lua/rom/lib/keyboard.lua) for the list of available names.
 
 Additionally it registers event listeners to keep track of the state of individual keys. This internal state can be queried using the following functions:
 - `keyboard.isAltDown(): boolean`  
