@@ -1,5 +1,7 @@
 This component represents a Carriage Controller block from the Redstone in Motion mod.
 
+**Important**: this component is only available if OpenComponents is also installed!
+
 Component name: `carriage`.  
 Callbacks:
 - `getAnchored(): boolean`  
