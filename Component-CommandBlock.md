@@ -1,5 +1,7 @@
 This component represents a vanilla command block.
 
+**Important**: this component is only available if OpenComponents is also installed!
+
 Component name: `command_block`.  
 Callbacks:
 - `getValue(): string`  
