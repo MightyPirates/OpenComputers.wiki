@@ -1,5 +1,7 @@
 This component represents a vanilla note block.
 
+**Important**: this component is only available if OpenComponents is also installed!
+
 Component name: `note_block`.  
 Callbacks:
 - `getPitch(): number`  
