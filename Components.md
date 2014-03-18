@@ -16,6 +16,7 @@ These components come with the mod and allow interacting with blocks or items of
 - [[Redstone Card|Component/Redstone]]
 - [[Robot|Component/Robot]]
 - [[Sign Upgrade|Component/Sign]]
+- [[Hologram Emitter|Component/hologram]]
 
 Adapter Block Components
 ------------------------
