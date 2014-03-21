@@ -65,7 +65,7 @@ Hard Disk Drive
 ![HDD Tier 2](http://i.imgur.com/VotNUmU.png)
 ![HDD Tier 3](http://i.imgur.com/biISDTj.png)
 
-Hard disk drives (HDDs) come in three tiers, with increasing storage capacity (each tier's capacity is configurable). They can store more data than a simple floppy, but are also more expensive to craft. They can also only be installed in [[computer cases|Blocks#basic-case]]. They can *not* be installed in robots.
+Hard disk drives (HDDs) come in three tiers, with increasing storage capacity (each tier's capacity is configurable). They can store more data than a simple floppy, but are also more expensive to craft. They can also only be installed in [[computer cases|Blocks#basic-case]] and servers. They can *not* be installed in robots.
 
 Memory
 ------
