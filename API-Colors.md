@@ -26,3 +26,4 @@ local colors = require("colors")
 local rs = component.redstone
 rs.setBundledOutput(sides.back, colors.green, rs.getBundledInput(sides.front, colors.blue))
 ```
+would output the back signal strength to the front.
