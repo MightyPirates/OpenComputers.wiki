@@ -14,7 +14,7 @@ Callbacks:
 Example use:
 ```lua
 local component = require("component")
-val nb = component.note_block -- get primary note block
+local nb = component.note_block -- get primary note block
 nb.setPitch(10)
 nb.trigger()
 for pitch = 1, 25 do
