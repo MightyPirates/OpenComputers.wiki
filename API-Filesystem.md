@@ -1,7 +1,5 @@
 This library allows a general way of interacting with file system components. While each component is it's own "folder", these folders can be "mounted" somewhere into a global directory tree. This allows seamlessly interacting on multiple file system components.
 
-Note that all there is an alias for the `filesystem` table, `fs`. So whenever you would use `filesystem.something` you can also use `fs.something`.
-
 - `filesystem.isAutorunEnabled(): boolean`  
   Returns whether autorun is currently enabled. If this is `true`, newly mounted file systems will be checked for a file named `autorun[.lua]` in their root directory. If such a file exists, it is executed.
 - `filesystem.setAutorunEnabled(value: boolean)`  
