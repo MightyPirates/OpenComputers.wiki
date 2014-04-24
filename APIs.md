@@ -5,7 +5,7 @@ First and foremost you should get familiar with the [Lua reference manual][lua-m
 
 OpenComputers makes an effort to largely emulate the standard library in areas that would usually interact with the host system - that being the I/O library. There are a few differences, which you can look up here: [[differences in the standard libraries|NonstandardLuaLibs]]. Most notably, the debug library is mostly  unavailable, and `load` only accepts text source files, no binary / pre-compiled Lua programs (for security reasons).
 
-Note that you now need to require all non-standard APIs (including the ones below) before you use them, i.e. all modules not listed in the [Lua reference manual][lua-manual].
+Note that you now need to `require` all non-standard APIs (including the ones below) before you use them, i.e. all modules not listed in the [Lua reference manual][lua-manual].
 For example, instead of simple going `local rs = component.redstone`, you now need to require the component API, like so:
 
 ```lua
