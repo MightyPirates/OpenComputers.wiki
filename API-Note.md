@@ -1,4 +1,4 @@
-This API provides functionality to convert music notes into their respective MIDI code and/or their frequency in Hertz, among other things. It it used in combination with computer.beep and note blocks (using OpenComponents).
+The Note API provides functionality to convert music notes into their respective MIDI code and/or their frequency in Hertz, among other things. It it used in combination with computer.beep and note blocks (using OpenComponents).
 
 - `note.midi(n: number or string): number`  
 Converts a note in string form (e.g. A#4 or Gb3, see below) or a given frequency into the respective MIDI code
