@@ -8,7 +8,7 @@ The first step is getting all the materials: you'll need a [[Basic Case|Blocks#b
 
 Now place them like in this image:
 ![Placement](http://i.imgur.com/fcWUzZY.png)
-Note that you can actually place them in any constellation you wish, as long as the blocks are next to each other.
+Note that you can actually place them in any configuration you wish, as long as the blocks are next to each other.
 
 Make sure your energy source actually produces energy and feeds it into the converter (e.g. when using Thermal Expansion energy cells make sure the right faces *emit* power).
 
