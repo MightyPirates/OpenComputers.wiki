@@ -117,7 +117,7 @@ Navigation Upgrade
 ------------------
 ![Navigation Upgrade](http://i.imgur.com/AF7YD5t.png)
 
-Allows the robot to tell its current position and facing. The position is relative to the center of the map that was used to craft the upgrade. The range in which the upgrade works depends on the size of the map that was used to craft the upgrade. The upgrade can be crafted together with another map to re-configure it and get the old map back.
+Allows the robot to tell its current position and facing. The position is relative to the center of the map that was used to craft the upgrade. The range in which the upgrade works depends on the size of the map that was used to craft the upgrade. The upgrade can be crafted together with another map to re-configure it and get the old map back.  [Component/Navigation]
 
 Others
 ======
