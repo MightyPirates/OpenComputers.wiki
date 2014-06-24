@@ -52,44 +52,44 @@
        ['size'] = 
        {
         ['address'] = (string),
-        ['name'] = (string) "list",
+        ['name'] = (string) "size",
         ['__call'] = (function) Takes 1 input (path), see filesystem.size
        }
        ['makeDirectory'] =
        {
         ['address'] = (string),
-        ['name'] = (string) "list",
+        ['name'] = (string) "makeDirectory",
         ['__call'] = (function) Takes 1 input (path), see filesystem.makeDirectory
        }
        ['rename'] = 
        {
         ['address'] = (string),
-        ['name'] = (string) "list",
+        ['name'] = (string) "rename",
         ['__call'] = (function) Takes 2 inputs (oldPath, newPath), see filesystem.rename
        },
        ['isDirectory'] = 
        {
         ['address'] = (string),
-        ['name'] = (string) "list",
+        ['name'] = (string) "isDirectory",
         ['__call'] = (function) Takes 1 inputs (path), see filesystem.isDirectory
        },
        ['exists'] = 
        {
         ['address'] = (string),
-        ['name'] = (string) "list",
-        ['__call'] = (function) Takes 1 inputs (path), see filesystem.isDirectory
+        ['name'] = (string) "exists",
+        ['__call'] = (function) Takes 1 inputs (path), see filesystem.exists
        },
        ['spaceTotal'] = 
        {
         ['address'] = (string),
-        ['name'] = (string) "list",
-        ['__call'] = (function) Takes 1 inputs (path), see filesystem.isDirectory
+        ['name'] = (string) "spaceTotal",
+        ['__call'] = (function) Dont know
        }, 
        ['isReadOnly'] = 
        {
         ['address'] = (string),
-        ['name'] = (string) "list",
-        ['__call'] = (function) Takes 1 inputs (path), see filesystem.isDirectory
+        ['name'] = (string) "isReadyOnly",
+        ['__call'] = (function) Takes 1 inputs (path), see filesystem.isReadyOnly
        },
        -- this table repesents the filesystem, as such it contains all the functions to deal with it, this includes read (), write (), seek () and close ().
        ['read'] = 
@@ -113,7 +113,7 @@
        ['close'] = 
        {
         ['address'] = (string),
-        ['name'] = (string) "seek",
+        ['name'] = (string) "close",
         ['__call'] = (function)
        }
       }
