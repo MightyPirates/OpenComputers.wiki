@@ -16,6 +16,7 @@ Now open the inventory of the Basic Case you just placed and insert the graphics
 ![Inventory](http://i.imgur.com/LiSsEpZ.png)
 
 After you've done that, press the power button (the big button in the middle of the GUI). And that's it, you *should* have a running computer!
+
 **Important** As of OC 1.3 you will also need to craft an OpenOS floppy as the operating system is not installed by default, for tier 1&2 you will need to craft a Disk Drive. You will also need a HardDrive to install OpenOS to so be sure to craft that as well.
 ![Terminal](http://i.imgur.com/qWXliN8.png)
 
