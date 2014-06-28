@@ -20,10 +20,11 @@ The operations refer to, from left to right: `copy`, `fill`, `set`, `setBackgrou
 Redstone Card
 -------------
 ![Redstone Card](http://i.imgur.com/5d5OTZE.png)
+![Redstone Card](http://i.imgur.com/XkbBzRn.png)
 
 Allows reading and emitting redstone signals around the computer or robot. This uses [[the same API|Component/Redstone]] as the [[Redstone I/O block|Blocks#redstone-io]].
 
-If the respective mods are also installed, this supports simple and bundled redstone signals for RedLogic and/or MineFactory Reloaded's RedNet.
+The second tier of this card allows interaction with other mods' redstone extensions. If the respective mods are also installed, this supports simple and bundled redstone signals for RedLogic and/or MineFactory Reloaded's RedNet. It also supports wireless redstone interaction with both the Chickenbones and the SlimeVoid versions of Wireless Redstone.
 
 Network Card
 ------------
@@ -40,6 +41,12 @@ Wireless Network Card
 This is an upgrade to [[normal network cards|Items#network-card]] that allows wireless sending of network messages in addition to normal ones.
 
 Make sure to set the signal strength or no wireless packet will be sent, but keep in mind that sending wireless messages requires energy (configurable).
+
+Linked Card
+-----------
+![Linked Card](http://i.imgur.com/ppCwGqw.png)
+
+This card is crafted in pairs. The two resulting cards are "linked", and can communicate with each other over any distance, even across dimensions. They behave similar to network cards, except that no port has to be opened. They also consume more energy per sent packet.
 
 Internet Card
 -------------
@@ -70,16 +77,43 @@ Hard disk drives (HDDs) come in three tiers, with increasing storage capacity (e
 Memory
 ------
 ![Memory Tier 1](http://i.imgur.com/BzJt0UB.png)
+![Memory Tier 1.5](http://i.imgur.com/jhq5UoY.png)
 ![Memory Tier 2](http://i.imgur.com/Q2CN47H.png)
-![Memory Tier 3](http://i.imgur.com/53vkds0.png)
-![Memory Tier 4](http://i.imgur.com/JJgpgAQ.png)
-![Memory Tier 5](http://i.imgur.com/tLGcQDC.png)
+![Memory Tier 2.5](http://i.imgur.com/53vkds0.png)
+![Memory Tier 3](http://i.imgur.com/JJgpgAQ.png)
+![Memory Tier 3.5](http://i.imgur.com/tLGcQDC.png)
 
-Memory (RAM) comes in five tiers, with increasing sizes (each tier's size is configurable). They fall into the three item tiers like so: {1}, {2, 3}, {4, 5}. Memory isn't really a component, since it does not provide any Lua callbacks, but it can be installed into [[computer cases|Blocks#basic-case]] to increase the available RAM of the computer, which allows running more complex programs.
+Memory (RAM) comes in five tiers, with increasing sizes (each tier's size is configurable). They fall into the three item tiers like so: {1, 1.5}, {2, 2.5}, {3, 3.5}. Memory isn't really a component, since it does not provide any Lua callbacks, but it can be installed into [[computer cases|Blocks#basic-case]] to increase the available RAM of the computer, which allows running more complex programs.
 
 Upgrades
 ========
 Upgrades are normal components, but the can only be used by robots in the robot's upgrade slot.
+
+Inventory Upgrade
+-----------------
+![Inventory Upgrade](http://i.imgur.com/jPAG9nS.png)
+
+This upgrade provides inventory space to a robot. You will usually want to install at least one of these in a robot. Each upgrade provides an additional 16 inventory slots, up to a maximum of 64 slots. Thus, adding more than 4 inventory upgrades has no effect.
+
+*Since version 1.3.*
+
+Inventory Controller Upgrade
+----------------------------
+![Inventory Controller Upgrade](http://i.imgur.com/x14AQUx.png)
+
+This upgrade allows the robot to interact in a more controlled fashion with inventories in the world. Robots with this upgrade can suck and drop items from and into specific slots in an inventory. This is particularly useful for interacting with advanced machines, where items have to go into specific slots, but can also come in handy for sorting systems.
+
+Additionally, this upgrade allows the robot to take more control over its own inventory, and change its equipped item on its own.
+
+*Since version 1.3.*
+
+Angel Upgrade
+-------------
+![Angel Upgrade](http://i.imgur.com/rUmywgS.png)
+
+This upgrade allows robots to place blocks in thin air, without a reference block, similar to a certain block by a certain mod this upgrade may or may not have been inspired by.
+
+*Since version 1.2.6.*
 
 Crafting Upgrade
 ----------------
@@ -119,8 +153,52 @@ Navigation Upgrade
 
 Allows the robot to tell its current position and facing. The position is relative to the center of the map that was used to craft the upgrade. The range in which the upgrade works depends on the size of the map that was used to craft the upgrade. The upgrade can be crafted together with another map to re-configure it and get the old map back.  [[Component/Navigation]]
 
+Battery Upgrade
+---------------
+![Battery Upgrade Tier1](http://i.imgur.com/WW5FMEb.png)
+![Battery Upgrade Tier2](http://i.imgur.com/aRO6w4H.png)
+![Battery Upgrade Tier3](http://i.imgur.com/IKpIDcA.png)
+
+This upgrade increases the internal energy buffer of robots, allowing them to operate longer without having to return to a charger. Storage is increased by 10000/15000/20000.
+
+*Since version 1.3.*
+
+Containers
+==========
+Containers are special items that can be built into robots to allow changing components in the robot on the fly. They are basically specialized inventory slots.
+
+Note that besides the items listed here, the Disk Drive also acts as a container, providing a dynamic floppy slot.
+
+Card Container
+---------------
+![Card Container Tier1](http://i.imgur.com/WSAMXNL.png)
+![Card Container Tier2](http://i.imgur.com/YPPQqTp.png)
+![Card Container Tier3](http://i.imgur.com/8HclvCk.png)
+
+This upgrade provides a card slot supporting a card up the tier of the container. For example, a tier two card container can take a tier two card.
+
+*Since version 1.3.*
+
+Upgrade Container
+---------------
+![Upgrade Container Tier1](http://i.imgur.com/pOIvgvd.png)
+![Upgrade Container Tier2](http://i.imgur.com/anlqafO.png)
+![Upgrade Container Tier3](http://i.imgur.com/5jm4EHE.png)
+
+This upgrade provides an upgrade slot supporting an upgrade up the tier of the container. For example, a tier two upgrade container can take a tier two upgrade.
+
+*Since version 1.3.*
+
 Others
 ======
+
+CPU
+---
+![CPU Tier 1](http://i.imgur.com/47DKZ8b.png)
+![CPU Tier 2](http://i.imgur.com/iUVp5iY.png)
+![CPU Tier 3](http://i.imgur.com/ZkzIJTv.png)
+
+CPUs, while not acting as components, are required to make a computer start up. They also control the number of components that can be connected to a computer before it will not start anymore / crash.
 
 Analyzer
 --------
