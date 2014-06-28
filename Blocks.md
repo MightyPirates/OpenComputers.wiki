@@ -5,9 +5,9 @@ Computers
 
 Computer Case
 ----------
-![Tier 1 Case](http://i.imgur.com/U0hyNpX.png)
-![Tier 2 Case](http://i.imgur.com/dwZTCPe.png)
-![Tier 3 Case](http://i.imgur.com/SXRiSLt.png)
+![Tier 1 Case](http://i.imgur.com/UgfiH9I.png)
+![Tier 2 Case](http://i.imgur.com/JOMw4fr.png)
+![Tier 3 Case](http://i.imgur.com/UOArCTr.png)
 
 The Computer Case is the basic building block for computers and houses the computer's extension cards, RAM and hard disks.
 - Slots: 2,1,1/2,2,2/3,2,3.
@@ -35,9 +35,9 @@ Display and User Input
 
 Screen
 ------
-![Tier 1 Screen](http://i.imgur.com/IoxkFlc.png)
-![Tier 2 Screen](http://i.imgur.com/zdrg22b.png)
-![Tier 3 Screen](http://i.imgur.com/foQGGF2.png)
+![Tier 1 Screen](http://i.imgur.com/T7MTSUA.png)
+![Tier 2 Screen](http://i.imgur.com/kmf6uCg.png)
+![Tier 3 Screen](http://i.imgur.com/abTiukz.png)
 
 Display text, controlled by a [[Graphics Card|Items#basic-graphics-card]] in a [[Case|Blocks#basic-case]].
 - Maximum resolution: 50x16/80x25/160x50.
@@ -48,6 +48,8 @@ Screens allow computers to display text, by binding them on a graphics card and 
 Note that screens of all tiers can be controlled by graphics cards of all tiers. However, the minimum capabilities of each combination apply. For example, when using an advanced screen via a basic graphics card, the maximum resolution and color depth will be limited by that of the graphics card.
 
 Tier two and three screens allow mouse input: it generates a `touch` signal on all computers in its network whenever a user either right-clicks/activates the display area of a screen *without* a keyboard - like a giant touch screen - or when left clicking on the display area in the GUI of a screen *with* a keyboard.
+
+As of version 1.3, tier 2 screens use a 16 color *palette*, that defaults to the Minecraft colors and can be manipulated as desired. Tier 3 screens have a hybrid color system, where 240 colors are "automatic" and a 16 color palette exists that defaults to different shades of grey, but can also be manipulated as desired.
 
 Keyboard
 -----------------
@@ -61,17 +63,22 @@ Note that a screen block for itself is just that. A screen. Displaying stuff. On
 
 Hologram Projector
 ------------------
-![Hologram Projector](http://i.imgur.com/Zot5mQU.png)
+![Tier 1 Hologram Projector](http://i.imgur.com/jHwTrgO.png)
+![Tier 2 Hologram Projector](http://i.imgur.com/jXzi8JS.png)
 
 This block projects a hologram in the area over it. The size of the hologram can be scaled from 1x1x1 block to 9x9x6 blocks. The number of 'voxels' will stay the same, regardless of scale though.
 It has resolution of 48x32x48 monochrome voxels (they can either be on or off). Each voxel in that 3D array can be set individually. Generated holograms will [look like this](http://i.imgur.com/aK8YjZR.png).
+
+The second tier of the hologram projector is also capable of displaying colored voxels - in three different colors. These colors can be set to any desired value, i.e. the color palette is editable.
+
+*Tier 2 since version 1.3.*
 
 Power and Networking
 ====================
 
 Capacitor
 ---------
-![Capacitor](http://i.imgur.com/lUERMxk.png)
+![Capacitor](http://i.imgur.com/z5SfEWS.png)
 
 Stores energy for later use. Can be filled and emptied very quickly. Note that some blocks have a small, internal storage capacity, to allow getting started quickly with a small setup (e.g. [[computer cases|Blocks#basic-case]] and [[Power Converters|Blocks#power-converter]]). This means you will have to keep supplying power almost non-stop, to avoid computers shutting down due to power loss. To increase the time a network can continue to function without new power being injected into it you can build capacitors to increase the networks' energy storage capacity.
 
@@ -79,7 +86,7 @@ You'll also want to have some capacitors ready to allow charging robots at a rea
 
 Power Converter
 -----------------
-![Power Converter](http://i.imgur.com/7d6Qule.png)
+![Power Converter](http://i.imgur.com/7Q6dAsP.png)
 
 Converts power from other mods to the internal energy type.  
 The default conversion rates are:
@@ -88,28 +95,32 @@ The default conversion rates are:
 - Thermal Expansion RF: 10:1
 - Universal Electricity Joules: 1:1.
 
-Note that computer cases and server racks also act as power converters, i.e. you can feed power from other mods directly into those, too, at the same rates.
+Note that computer cases and server racks, as well as the assembler, disassembler and charger blocks also act as power converters, i.e. you can feed power from other mods directly into those, too, at the same rates. The rule of thumb is: if it requires power to run and can operate independent of a computer (or is a computer) it can accept power.
 
 Since there is no way to generate the mods internal energy directly at this point you'll definitely need one of these. Well, the exception is the generator upgrade for robots, but that energy can only be used by the robot with the upgrade.
 
 Power Distributor
 -----------------
-![Power Distributor](http://i.imgur.com/4wpbo25.png)
+![Power Distributor](http://i.imgur.com/bowxbSQ.png)
 
 Distributes energy between different networks. This can be useful for powering multiple sub-networks that should not connect to each other. For example, you'll usually want to try and keep different computers in different networks - unless you have a startup script on each computer that manually assigns the primary components. Otherwise you'll frequently end up with the computers binding the wrong screen and/or keyboard on startup, for example, or even multiple computer binding to the same screen.
 
 Switch
 ------
-![Switch](http://i.imgur.com/wCkBDYy.png)
+![Switch](http://i.imgur.com/9HvyFR0.png)
 
 The Switch allows connecting different networks to each other. Only network messages will be passed along, components will not be visible through this. Use this to separate networks while still allowing communication using Network Cards. The reasoning is the same as for the [[Power Distributor|Blocks#power-distributor]] not connecting its adjacent networks: you may often wish to keep your sub-networks separate. This allows computers in different sub-networks to communicate without having to go all out and use wireless networks.
+
+Note that switches have a limited bandwidth. They will only transfer one packet per 5 ticks (250ms) and their internal queue is limited to 20 packets. If you exceed this limit you will experience dropped packets. Also note that packets can be relayed no more than 5 times. After that the packet is dropped.
+
+Switches will not route packets back where they came from, but it is still possible to generate loops where packets will then arrive multiple times, so keep that in mind.
 
 The Switch block also serves as a ComputerCraft peripheral, providing an interface imitating that of ComputerCraft's (wired) modems. It will forward network messages sent from ComputerCraft to the OpenComputers side, which can be received if a [[Network Card|Items#network-card]] is installed. It will also receive OpenComputers' network messages and push a corresponding signal in CC computers attached to the adapter. Note that network messages in OpenComputers do not require a "response port" like ComputerCraft does. If the first argument for the network message is a number, it will be interpreted as the response port to tell ComputerCraft receivers, otherwise the response port will be set to `-1`.  
 *Note*: this functionality was available via the Adapter block before 1.1.0.
 
 Access Point
 ------------
-![Access Point](http://i.imgur.com/6afusV2.png)
+![Access Point](http://i.imgur.com/6Hj0Qbb.png)
 
 The Access Point is an improved version of the Switch. It allows for the same functionality and more: it also receives and relays wireless messages! It converts wireless messages into wired ones and vice versa, given its signal strength is not set to zero. For example, placing an Access Point next to a computer with a normal network card will allow it to send network messages to another computer with a wireless network card that is in range of the access point, as well as receive messages from it.
 
@@ -124,7 +135,7 @@ A cheap way of connecting blocks. As described [[on the start page|Home#connecti
 
 Disk Drive
 ----------
-![Disk Drive](http://i.imgur.com/nFwbhnU.png)
+![Disk Drive](http://i.imgur.com/l1FNByP.png)
 
 Allows reading and writing [[floppies|Items#floppy-disk]]. ComputerCraft floppies are also supported.
 
@@ -141,9 +152,31 @@ Allows reading and emitting redstone signals around the block. Can be controlled
 
 Like redstone cards, this offers the [[redstone component|Component/Redstone]] API. Note that while redstone cards rely on the container's orientation for the sides in their API, the redstone I/O block always uses absolute directions, e.g. `sides.north`.
 
+Disassembler
+------------
+![Disassembler](http://i.imgur.com/QUvLpmW.png)
+
+This block can be used to... recycle OC's items and blocks. It will take items put into it apart, and output the original parts of the item or block. If there is an adjacent inventory, output will be placed into that inventory. Otherwise the items are spawned in the world.
+
+This block is particularly useful for taking apart old tier one equipment, or for disassembling robots that didn't quite turn out the way you wanted them to.
+
+**Warning**: there is a 5% chance for each outputted item to break. For example, when disassembling and object that consists of 100 items of type "X", on average you will only get 95 of them back. This value can be changed in the config, if you think this is too harsh / not harsh enough.
+
+*Since version 1.3.*
+
+Geolyzer
+--------
+![Geolyzer](http://i.imgur.com/3X4MuDK.png)
+
+This block allows scanning its surroundings for the hardness of blocks. It's vertical range is 32 blocks up and down, so a column of height 64 in total. It operates in "columns", e.g. when scanning at the relative coordinates (0, 0) it will scan the blocks 32 below and above (and including) the geolyzer block.
+
+The returned values are (with some noise) the hardness values of the scanned blocks. This is useful for detecting ores (which are usually harder than stone) and for generating 'maps' that can be displayed on the hologram projector.
+
+*Since version 1.3.*
+
 Adapter
 -------
-![Adapter](http://i.imgur.com/zxBEqS5.png)
+![Adapter](http://i.imgur.com/glRpwQX.png)
 
 Used to control non-component blocks, such as vanilla blocks or blocks from other mods. You will most likely also install [OpenComponents](https://github.com/MightyPirates/OpenComponents) to make this block more useful.
 
@@ -154,9 +187,19 @@ If you're a modder it's pretty easy to write a driver, you just have to implemen
 Robotics
 ========
 
+Assembler
+---------
+![Robot Assembler](http://i.imgur.com/JdKDQMK.png)
+
+This machine is used to assemble a robot from its individual parts. You can configure your robot in a lot of detail here, but keep in mind that most parts will be fixed once the robot is assembled, so choose wisely. Assembly takes a short amount of time, but consumes a good bit of energy.
+
+For a basic robot you will generally want to add the parts you also use to build a computer, i.e. a CPU, RAM, a medium with an operating system on it, and unless you want a "headless" robot, a screen, a keyboard and a GPU.
+
+*Since version 1.3.*
+
 Charger
 -------
-![Charger](http://i.imgur.com/k4XwkcM.png)
+![Charger](http://i.imgur.com/oR03159.png)
 
 Transfers energy from capacitors into adjacent robots. The transfer rate depends on the incoming redstone signal, where no signal means don't charge robots, and maximum strength means charge at full speed.
 
