@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This component is provided by the Hologram Projector.  
 These can be used to create holographic projections in a resolution of 48x32x48, over a maximum area of 9x6x9 blocks. Holograms are defined via 48x48 32-bit bit masks, where each bit defines whether the voxel at that height should be on or off.
 
