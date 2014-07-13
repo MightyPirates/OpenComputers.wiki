@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This component is provided by the [[crafting upgrade|Items#crafting-upgrade]] for robots.
 
 Component name: `crafting`.  
