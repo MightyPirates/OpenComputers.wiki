@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This lists the callbacks made available by the Internet Card. Also see the [[Internet API|API/Internet]] for more comfortable access to the HTTP and TCP functionality.
 
 - `internet.isHttpEnabled():boolean`  
