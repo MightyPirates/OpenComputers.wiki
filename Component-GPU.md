@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This is the component provided by [[graphics cards|Items#basic-graphics-card]]. For simple programs the [[term API|API/Term]] will usually all you need. For more complex operations, or to get a bit more performance, you may wish to interact with the GPU directly, though.
 
 Component name: `gpu`.  
