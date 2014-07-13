@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This tutorial will demonstrate how to build a simple computer.
 
 The first step is getting all the materials: you'll need a [[Basic Case|Blocks#basic-case]], a [[Basic Screen|Blocks#basic-screen]], a [[Keyboard|Blocks#keyboard]], a [[Basic Graphics Card|Blocks#basic-graphics-card]], a [[CPU|Items#cpu]], some [[RAM|Items#memory]], a [[Power Converter|Blocks#power-converter]] and lastly, some power source. We'll use a BuildCraft Stirling Engine in this example.
