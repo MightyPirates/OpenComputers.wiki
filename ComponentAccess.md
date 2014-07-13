@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This page describes how to get access to a [[component's API|Components]] from Lua. To recap: components are blocks or items that provide some API to Lua programs running on computers connected to said component.
 
 Addresses
