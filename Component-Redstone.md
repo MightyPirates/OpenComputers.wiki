@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This component represents a [[Redstone card|Items]]. Note that the functions for bundled input/output are only available if a mod providing bundled Redstone (RedLogic, Project Red (with Version  1.1), MineFactory Reloaded) is installed.
 
 Component name: `redstone`.  
