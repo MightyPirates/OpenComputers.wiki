@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 If enabled in the config, computers can be "owned", i.e. the list of users of a computer (see [[the computer API|API/Computer]]) determines how players can interact with a computer. Specifically, only players registered as users can:
 - Change a computer's inventory.
 - Break the computer case (robots are exempt, they can always be broken, to avoid griefing).
