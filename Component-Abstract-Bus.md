@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This card allows for interfacing with [Stargate Tech 2](http://mod-stargatetech.com/)'s Abstract Bus system.
 
 Component name: `abstract_bus`.  
