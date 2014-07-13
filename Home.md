@@ -1,5 +1,9 @@
-Welcome to the documentation of OpenComputers!
-==============================================
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
 
 This wiki is organized several parts:
 - General information (this page).
@@ -50,7 +54,6 @@ Configurability
 ---------------
 
 Almost every aspect of the mod can be tweaked via the configuration file. Not a fan of computers requiring power to run? Set their running cost to zero. Don't want power to play a role at all? Disable it completely! Think robots move too slow? Make 'em faster. Want bigger multi-block screens? Increase the maximum size. Just have a look at the [default configuration file][config] to see all the options. They are hopefully well enough documented.
-
 
 [Lua]: http://www.lua.org/
 [Eris]: https://github.com/fnuecke/eris
