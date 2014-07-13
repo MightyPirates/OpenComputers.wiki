@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 The component API is used to access and interact with components available to a computer. Also see [[the page on component interaction|ComponentAccess]].
 
 - `component.doc(address:string, method:string): string`  
