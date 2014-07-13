@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 When [[writing programs|Tutorial/WritingCode]] you'll usually want to have your programs stick around, so the `/tmp` folder is no long-term solution. Enter [[hard drives|Items#hard-disk-drive]]. When you put a hard drive into a computer it will be automatically mounted in the `/mnt` folder, named after the first letters of its address. While this may be enough for experimenting, you'll want more flexibility and comfort after a while. This tutorial will introduce the concept of labeling and mounting hard drives.
 
 *Note*: all concepts in this tutorial also apply to [[floppy disks|Items#floppy-disk]].
