@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This API provides shell related functionality, such as the current working directory, program search path and aliases for the shell.
 
 - `shell.getAlias(alias: string): string`  
