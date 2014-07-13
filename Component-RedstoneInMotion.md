@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 This component represents a Carriage Controller block from the Redstone in Motion mod.
 
 **Important**: this component is only available if OpenComponents is also installed!
