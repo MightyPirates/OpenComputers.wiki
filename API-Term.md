@@ -1,3 +1,10 @@
+[![](http://i.imgur.com/GKcszRV.png)](http://ocdoc.cil.li/)
+
+For those that don't like images: the wiki has moved to a new place, http://ocdoc.cil.li/.  
+*This wiki will no longer be updated.*
+
+****
+
 Provides a simplified way of writing text to screens and reading user input, so you don't have to manually interact with the GPU API for these cases.
 
 - `term.isAvailable(): boolean`  
